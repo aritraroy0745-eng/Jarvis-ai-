@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis AI",
+  "description": "Futuristic native Android AI personal assistant with 3D holographic orb, Gemini AI and Live audio, camera vision, wake-word voice control, phone & accessibility automation, and productivity tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

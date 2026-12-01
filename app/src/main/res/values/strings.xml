@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Jarvis AI</string>
+    <string name="jarvis_title">JARVIS</string>
+    <string name="jarvis_subtitle">ROBOTIC AI CORE</string>
+    <string name="accessibility_service_description">Allows Jarvis AI to perform hands-free voice automation across apps: tapping UI controls, typing messages, scrolling, swiping, navigation, and reading visible screen text.</string>
+    <string name="notification_listener_label">Jarvis Notification Reader</string>
+    <string name="voice_service_channel_name">Jarvis Voice &amp; Wake Word</string>
+    <string name="screen_share_channel_name">Jarvis Screen Share</string>
+    <string name="reminder_channel_name">Jarvis Reminders</string>
+    <string name="gemini_notice_missing_key">AI Provider Key needed for cloud chat &amp; coding. Save any Gemini, Groq, Claude, OpenAI, or OpenRouter key in Settings.</string>
+    <string name="gemini_notice_connected">Always-Online AI Core connected. Voice, vision, coding, and full phone control active.</string>
+    <string name="cd_jarvis_orb">Jarvis 3D holographic AI orb</string>
+    <string name="cd_settings">Open Jarvis configuration</string>
+    <string name="cd_camera">Open camera vision</string>
+    <string name="cd_vision">Open visual intelligence</string>
+    <string name="cd_mic">Activate voice command</string>
+    <string name="cd_power">Toggle active assistant session</string>
+    <string name="cd_menu">Open expandable controls and tools</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_floating_orb">Launch floating holographic orb</string>
+</resources>
